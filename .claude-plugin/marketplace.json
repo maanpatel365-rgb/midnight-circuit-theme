@@ -1,0 +1,5 @@
+{
+  "name": "midnight-circuit-theme",
+  "owner": { "name": "maanpatel365-rgb" },
+  "plugins": [{ "name": "midnight-circuit", "source": "./" }]
+}

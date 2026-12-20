@@ -1,0 +1,7 @@
+{
+  "name": "midnight-circuit",
+  "version": "0.1.0",
+  "description": "Midnight Circuit: an animated night street-circuit backdrop for Claude chats, with a pit-lane lap board",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
